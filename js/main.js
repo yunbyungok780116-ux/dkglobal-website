@@ -44,7 +44,7 @@
   }
 
   document.querySelectorAll(".lang__btn").forEach(function (b) {
-    b.addEventListener("click", function () { if (root.lang !== b.dataset.lang) applyLang(b.dataset.lang); });
+    b.addEventListener("click", function () { applyLang(b.dataset.lang); });
   });
 
   /* ======================= Manifesto (word split) ======================= */
