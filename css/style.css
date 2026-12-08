@@ -152,7 +152,7 @@ body::after {
 .intro {
   position: fixed; inset: 0; z-index: 300;
   background: var(--black);
-  display: grid; place-content: center; justify-items: center; gap: 22px;
+  display: none; place-content: center; justify-items: center; gap: 22px;
   transition: transform 1s var(--ease-io);
 }
 .intro__seal {
@@ -168,6 +168,8 @@ body::after {
 }
 @keyframes stamp { 60% { transform: scale(.94) rotate(0); opacity: 1; } 100% { transform: none; opacity: 1; } }
 @keyframes fadeIn { to { opacity: .8; } }
+/* Intro overlay only when JS runs (no-JS crawlers see the page, not a blank splash → avoids soft-404) */
+.js .intro { display: grid; }
 .intro.is-done { transform: translateY(-100%); }
 .intro.is-gone { display: none; }
 
@@ -822,13 +824,13 @@ html[lang="ko"] .footer__info dt { font-family: var(--body); letter-spacing: .04
 .js .rv-clip.in { clip-path: inset(0); transition: clip-path 1.6s var(--ease-io); }
 
 .no-motion *, .no-motion *::before, .no-motion *::after { transition: none !important; animation: none !important; }
-.no-motion .intro { display: none; }
+.no-motion .intro, .js.no-motion .intro { display: none; }
 html.no-motion { scroll-behavior: auto; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
-  .intro { display: none; }
+  .intro, .js .intro { display: none; }
   .manifesto { height: auto; }
   .manifesto__pin { position: static; height: auto; padding: 120px 0; }
   .manifesto__text .w { color: var(--black); }
