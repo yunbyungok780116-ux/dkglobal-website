@@ -20,6 +20,9 @@
     return "ko";
   }
 
+  var mdEl = document.querySelector('meta[name="description"]');
+  var BASE_META = { title: document.title, desc: mdEl ? mdEl.content : "" };   // Korean = static HTML meta
+
   function applyLang(lang) {
     var t = dict[lang]; if (!t) return;
     root.lang = lang;
@@ -34,8 +37,8 @@
         var p = pair.split(":"); if (p.length === 2 && t[p[1]] != null) el.setAttribute(p[0], t[p[1]]);
       });
     });
-    document.title = t["meta.title"];
-    var md = document.querySelector('meta[name="description"]'); if (md) md.content = t["meta.description"];
+    document.title = lang === "ko" ? BASE_META.title : t["meta.title"];
+    if (mdEl) mdEl.content = lang === "ko" ? BASE_META.desc : t["meta.description"];
     var ogl = document.querySelector('meta[property="og:locale"]'); if (ogl) ogl.content = lang === "ko" ? "ko_KR" : "en_US";
     document.querySelectorAll(".lang__btn").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
     try { localStorage.setItem(STORE_KEY, lang); } catch (e) {}
