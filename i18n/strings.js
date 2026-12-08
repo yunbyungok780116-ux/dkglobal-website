@@ -140,9 +140,9 @@ window.I18N = {
   },
 
   ko: {
-    "meta.title": "디케이글로벌제약 공식 홈페이지 | ㈜디케이글로벌제약 DK GLOBAL PHARM INC.",
+    "meta.title": "디케이글로벌제약 | DK GLOBAL PHARM",
     "ft.brand": "브랜드", "ft.brand.v": "브레온팝 BREONPOP (제조의뢰자·판매원)",
-    "meta.description": "㈜디케이글로벌제약(DK GLOBAL PHARM INC.) 공식 홈페이지. 아트 라이선싱 기반 K-뷰티·K-오럴케어 기업으로, 프리미엄 오럴뷰티 브랜드 브레온팝(BREONPOP)의 제조의뢰자·판매원입니다. 경기도 고양시 소재.",
+    "meta.description": "디케이글로벌제약 공식 홈페이지. 아트 라이선싱 기반 K-뷰티·K-오럴케어 기업이자 프리미엄 브랜드 브레온팝 운영사입니다.",
 
     "a11y.skip": "본문 바로가기",
     "a11y.menu": "메뉴 열기",
