@@ -3,7 +3,8 @@
    English display headlines are set directly in the HTML (identical in both languages by design). */
 window.I18N = {
   en: {
-    "meta.title": "DK GLOBAL PHARM ㈜디케이글로벌제약 — Where Art Becomes Beauty Business",
+    "meta.title": "DK GLOBAL PHARM INC. Official Website | ㈜디케이글로벌제약 — Where Art Becomes Beauty Business",
+    "ft.brand": "Brands", "ft.brand.v": "BREONPOP (brand owner & distributor)",
     "meta.description": "DK GLOBAL PHARM (㈜디케이글로벌제약) is an art-licensing based K-Beauty & K-Oral Care platform company, licensed for Kendra Dandy's cheetah art characters and home of the premium oral beauty brand BREONPOP.",
 
     "a11y.skip": "Skip to content",
@@ -128,19 +129,20 @@ window.I18N = {
     "contact.addr2": "Tenant of Dongguk University BMC Startup Incubation Center",
     "contact.email": "Email",
     "contact.hq": "Headquarters",
-    "contact.factory": "Factory",
-    "contact.factory.v": "155-34 Seonghyeon-ro, Ilsandong-gu, Goyang-si, Gyeonggi-do, Republic of Korea",
+    "contact.factory": "Contract manufacturer",
+    "contact.factory.v": "Neo Medical Pharm Co., Ltd. — 155-34 Seonghyeon-ro, Ilsandong-gu, Goyang-si, Gyeonggi-do, Republic of Korea",
 
     /* FOOTER */
     "ft.company": "Company", "ft.ceo": "CEO", "ft.brn": "Business Reg. No.", "ft.addr": "Headquarters", "ft.email": "Email",
-    "ft.factory": "Factory",
+    "ft.factory": "Contract manufacturer",
     "ft.addr.v": "Room 203, Industry-Academic Cooperation Bldg., Dongguk University, 32 Dongguk-ro, Ilsandong-gu, Goyang-si, Gyeonggi-do, Korea",
-    "ft.factory.v": "155-34 Seonghyeon-ro, Ilsandong-gu, Goyang-si, Gyeonggi-do, Korea"
+    "ft.factory.v": "Neo Medical Pharm Co., Ltd. — 155-34 Seonghyeon-ro, Ilsandong-gu, Goyang-si, Gyeonggi-do, Korea"
   },
 
   ko: {
-    "meta.title": "㈜디케이글로벌제약 | DK GLOBAL PHARM — 예술을 뷰티 비즈니스로",
-    "meta.description": "㈜디케이글로벌제약은 아트 라이선싱 기반 K-뷰티·K-오럴케어 플랫폼 기업입니다. Kendra Dandy의 치타 아트 캐릭터 라이선스를 바탕으로 프리미엄 오럴뷰티 브랜드 BREONPOP을 전개합니다.",
+    "meta.title": "디케이글로벌제약 공식 홈페이지 | ㈜디케이글로벌제약 DK GLOBAL PHARM INC.",
+    "ft.brand": "브랜드", "ft.brand.v": "브레온팝 BREONPOP (제조의뢰자·판매원)",
+    "meta.description": "㈜디케이글로벌제약(DK GLOBAL PHARM INC.) 공식 홈페이지. 아트 라이선싱 기반 K-뷰티·K-오럴케어 기업으로, 프리미엄 오럴뷰티 브랜드 브레온팝(BREONPOP)의 제조의뢰자·판매원입니다. 경기도 고양시 소재.",
 
     "a11y.skip": "본문 바로가기",
     "a11y.menu": "메뉴 열기",
@@ -255,12 +257,12 @@ window.I18N = {
     "contact.addr2": "동국대학교 BMC창업보육센터 입주기업",
     "contact.email": "이메일",
     "contact.hq": "본사",
-    "contact.factory": "공장",
-    "contact.factory.v": "경기도 고양시 일산동구 성현로 155-34",
+    "contact.factory": "제조원(위탁)",
+    "contact.factory.v": "㈜네오메디칼제약 · 경기도 고양시 일산동구 성현로 155-34",
 
     "ft.company": "상호", "ft.ceo": "대표", "ft.brn": "사업자등록번호", "ft.addr": "본사", "ft.email": "이메일",
-    "ft.factory": "공장",
+    "ft.factory": "제조원(위탁)",
     "ft.addr.v": "경기도 고양시 일산동구 동국로 32, 동국대학교 산학협력관 203호",
-    "ft.factory.v": "경기도 고양시 일산동구 성현로 155-34"
+    "ft.factory.v": "㈜네오메디칼제약 · 경기도 고양시 일산동구 성현로 155-34"
   }
 };

@@ -17,7 +17,7 @@
     var q = new URLSearchParams(location.search).get("lang");
     if (q === "ko" || q === "en") return q;
     try { var s = localStorage.getItem(STORE_KEY); if (s === "ko" || s === "en") return s; } catch (e) {}
-    return "en";
+    return "ko";
   }
 
   function applyLang(lang) {

@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.dkglobal.co.kr/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.dkglobal.co.kr/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.dkglobal.co.kr/?lang=ko"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dkglobal.co.kr/"/>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://www.dkglobal.co.kr/img/logo-512.png</image:loc></image:image>
+    <image:image><image:loc>https://www.dkglobal.co.kr/img/og-image.jpg</image:loc></image:image>
   </url>
 </urlset>
